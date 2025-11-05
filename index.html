@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="theme-toggle">
+    <button id="themeToggle">🌙</button>
+  </div>
+  <div class="container">
+    <h1>Mi To-Do List</h1>
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Buscar tareas...">
+    </div>
+    <div class="input-container">
+      <input type="text" id="taskInput" placeholder="Escribe una tarea...">
+      <select id="categorySelect">
+        <option value="">Categoría</option>
+        <option value="personal">Personal</option>
+        <option value="trabajo">Trabajo</option>
+        <option value="compras">Compras</option>
+        <option value="otros">Otros</option>
+      </select>
+      <input type="date" id="dueDateInput">
+      <button id="addBtn">Agregar</button>
+    </div>
+    <div class="filters">
+      <select id="filterStatus">
+        <option value="all">Todas</option>
+        <option value="active">Pendientes</option>
+        <option value="completed">Completadas</option>
+      </select>
+      <select id="filterCategory">
+        <option value="">Todas las categorías</option>
+        <option value="personal">Personal</option>
+        <option value="trabajo">Trabajo</option>
+        <option value="compras">Compras</option>
+        <option value="otros">Otros</option>
+      </select>
+      <button id="sortBtn">Ordenar por fecha</button>
+    </div>
+    <div id="feedback" class="feedback"></div>
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
